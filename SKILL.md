@@ -19,6 +19,10 @@ description: "从《秦二世必须死》《显微镜下的大明》《风起陇
 
 当用户询问 Core 未覆盖的技法时，先读取对应 chapters 文件再回答。
 
+## 跨 Agent 兼容
+
+本文件遵循开放的 Agent Skills 约定（YAML frontmatter 的 `name` / `description` + Markdown 正文），不依赖任何平台的专有工具、API 或运行时；所有链接均为相对路径。任何支持加载 `SKILL.md` 的 agent（WorkBuddy、Claude Code、Cursor、Codex 等）将本目录放入其 skill 目录后即可直接使用，无需改写。文件首部的 `argument-hint` 注释为部分平台的可选增强，不影响加载。
+
 ---
 
 ## 核心公式（一句话）
